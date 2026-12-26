@@ -7,10 +7,10 @@ export const env = {
 
   // 默认启用的搜索引擎 - Default enabled engines
   DEFAULT_ENGINES: [
-    "google",
+    // "google", //没有key
     "brave",
     "duckduckgo",
-    // "bing" // Bing 目前结果不稳定，默认禁用 - Bing results are currently unstable, disabled by default
+    "bing" // Bing 目前结果不稳定，默认禁用 - Bing results are currently unstable, disabled by default
   ],
 
   // Google Custom Search API credentials
